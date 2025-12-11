@@ -1,10 +1,6 @@
 <!-- Auto Light/Dark Gradient Banner -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=9F37FF&center=true&vCenter=true&width=900&lines=Hey+I'm+Jaimil+Gorajiya+👋;Software+Developer;Full+Stack+Capable;Building+Modern+Web+Apps+🚀">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=6C63FF&center=true&vCenter=true&width=900&lines=Hey+I'm+Jaimil+Gorajiya+👋;Software+Developer;Full+Stack+Capable;Building+Modern+Web+Apps+🚀">
-    <img alt="Typing Animation Banner">
-  </picture>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=900&color=9F37FF&center=true&vCenter=true&width=900&lines=Hey+I'm+Jaimil+Gorajiya+👋;Software+Developer;Full+Stack+Capable;Building+Modern+Web+Apps+🚀" />
 </p>
 
 <!-- Wave Divider -->
@@ -72,6 +68,7 @@
 🔗 https://github.com/jaimilgorajiya/Quotaion-Generation-System  
 
 ---
+
 ### 🔹 **Resume Builder**
 📝 Dynamic resume creation tool  
 🔗 https://github.com/jaimilgorajiya/Resume_Builder  
@@ -84,7 +81,6 @@
 
 ---
 
-
 ### 🔹 **Password Utils**
 🔐 Secure password hashing & utilities  
 🔗 https://github.com/jaimilgorajiya/password-utils  
@@ -93,26 +89,27 @@
 
 # 🏆 GitHub Trophies  
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jaimilgorajiya&theme=tokyonight&no-frame=true&margin-w=15" />
+  <img src="https://github-profile-trophy.vercel.app/?username=jaimilgorajiya&theme=chalk&no-frame=true&row=1&column=7" />
 </p>
+
 
 ---
 
 # 📊 GitHub Stats  
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=jaimilgorajiya&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=jaimilgorajiya&theme=tokyonight" />
+  <img height="180" src="https://streak-stats.demolab.com?user=jaimilgorajiya&theme=tokyonight" />
+  <img height="180" src="https://github-readme-stats-git-masterorgs-projects.vercel.app/api?username=jaimilgorajiya&show_icons=true&theme=tokyonight&count_private=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaimilgorajiya&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats-git-masterorgs-projects.vercel.app/api/top-langs/?username=jaimilgorajiya&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
 # 📈 Activity Graph  
 <p align="center">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=jaimilgorajiya&theme=tokyo-night" />
+ <img src="https://github-readme-activity-graph.vercel.app/graph?username=jaimilgorajiya&theme=react-dark&area=true" />
 </p>
 
 ---
@@ -126,6 +123,9 @@
 ---
 
 # 🐍 Contribution Snake  
+⚠ **NOTE:** Snake animation will only work **after GitHub Action is installed**.  
+If you want, I can set it up for you.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/jaimilgorajiya/jaimilgorajiya/output/github-contribution-grid-snake.svg" />
 </p>
@@ -140,7 +140,5 @@
 </p>
 
 ---
-
-
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/wave.svg" width="100%">
